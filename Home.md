@@ -1,4 +1,4 @@
-# Simple Stock System
+# Simple Stock System Application
 
 The project is a POC for a very simple stock system.
 
