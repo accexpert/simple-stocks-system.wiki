@@ -11,7 +11,8 @@ Running application (from the project root):
 
 `java -jar target/stocks-1.0-SNAPSHOT-jar-with-dependencies.jar`
 
-Application usage:
+**Application usage:**
+
 Initial screen display the options accepted from command line:
 
     --------------------------------------------------------------------------------------------------------------------------------------------
@@ -26,7 +27,7 @@ Initial screen display the options accepted from command line:
     Select option: 
 
 
-Sample calculation screen:
+**Sample calculation screen:**
 
     --------------------------------------------------------------------------------------------------------------------------------------------
     Stock symbol   Dividend Yield      P/E ratio           Geometric Mean      Stock Price         
@@ -34,7 +35,7 @@ Sample calculation screen:
     TEA            0.0                 0.0                 1.0510606529664281  52.43062690183143   
     --------------------------------------------------------------------------------------------------------------------------------------------
 
-Sample display stocks screen:
+**Sample display stocks screen:**
 
     --------------------------------------------------------------------------------------------------------------------------------------------
     Stock symbol   Stock type     Last Dividend  Fixed Dividend Par Value      Share Quantity Created                  Last Updated             
