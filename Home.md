@@ -1,6 +1,6 @@
 # Simple Stock System Application
 
-The project is a basic POC for a very simple stock system.
+The project is a quick and basic POC for a very simple stock system.
 
 In order to compile and run the project, Java 8 and Maven is required. Linux is the preferred OS.
 Compiling the project (from the project root):
