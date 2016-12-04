@@ -1,4 +1,4 @@
-# Simple Stock System Application
+# Simple Stock System Application - Java
 
 The project is a basic POC for a very simple stock system.
 
