@@ -13,7 +13,7 @@ Running application (from the project root):
 
 **Application usage:**
 
-Initial screen display the options accepted from command line:
+Initial screen displays options accepted from the command line:
 
     --------------------------------------------------------------------------------------------------------------------------------------------
     Available options
