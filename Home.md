@@ -4,9 +4,11 @@ The project is a POC for a very simple stock system.
 
 In order to compile and run the project, Java 8 and Maven is required. Linux is the preferred OS.
 Compiling the project (from the project root):
+
 `mvn clean install`
 
 Running application (from the project root):
+
 `java -jar target/stocks-1.0-SNAPSHOT-jar-with-dependencies.jar`
 
 Application usage:
