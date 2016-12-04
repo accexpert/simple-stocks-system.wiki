@@ -2,7 +2,7 @@
 
 The project is a basic POC for a very simple stock system.
 
-Also a POC written in Java Spring Boot (is based on the current project code) can be found at [https://github.com/accexpert/simple-stocks-system-spring-boot/wiki](https://github.com/accexpert/simple-stocks-system-spring-boot/wiki)
+Also a POC written in Java Spring Boot (based on the current project code) can be found at [https://github.com/accexpert/simple-stocks-system-spring-boot/wiki](https://github.com/accexpert/simple-stocks-system-spring-boot/wiki)
 
 In order to compile and run the project, Java 8 and Maven is required. Linux is the preferred OS.
 Compiling the project (from the project root):
